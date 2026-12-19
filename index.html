@@ -99,14 +99,20 @@
                     <i class="fas fa-lock"></i> EMOJI_CRYPT
                 </a>
                 <a href="wifi-map.html" class="nav-item">
-    <i class="fas fa-map-marked-alt"></i> WIFI_MAP
-</a>
-<a href="fingerprint.html" class="nav-item">
-    <i class="fas fa-fingerprint"></i> FINGERPRINT
-</a>
-<a href="academy/index.html" class="nav-item">
-    <i class="fas fa-graduation-cap"></i> ACADEMY
-</a>
+                    <i class="fas fa-map-marked-alt"></i> WIFI_MAP
+                </a>
+                <a href="fingerprint.html" class="nav-item">
+                    <i class="fas fa-fingerprint"></i> FINGERPRINT
+                </a>
+                <a href="onions.html" class="nav-item">
+                    <i class="fas fa-user-secret"></i> ONIONS
+                </a>
+                <a href="academy/index.html" class="nav-item">
+                    <i class="fas fa-graduation-cap"></i> ACADEMY
+                </a>
+                <a href="onions.html?page=2" class="nav-item nav-next" title="Next directory page">
+                    NEXT <i class="fas fa-arrow-right"></i>
+                </a>
             </nav>
         </header>
 
@@ -280,7 +286,7 @@
             <div class="ad-container">
                 <p class="ad-label"><i class="fas fa-ad"></i> SPONSORED_INTELLIGENCE</p>
                 <script async="async" data-cfasync="false" src="https://pl28558446.profitableratecpmnetwork.com/e81d07d58d502a501a18f60e43a6de72/invoke.js"></script>
-<div id="container-e81d07d58d502a501a18f60e43a6de72"></div>
+                <div id="container-e81d07d58d502a501a18f60e43a6de72"></div>
             </div>
 
             <section class="dorks-section">
@@ -298,7 +304,7 @@
                     </div>
                 </div>
                 <div class="dorks-grid" id="dorks-container" aria-label="Google Dork Categories">
-                    </div>
+                </div>
             </section>
 
             <div id="dork-modal" class="modal hidden">
@@ -310,7 +316,7 @@
                         </button>
                     </div>
                     <div class="modal-body" id="modal-body">
-                        </div>
+                    </div>
                 </div>
             </div>
 
@@ -393,7 +399,7 @@
                     </button>
                 </div>
                 <div id="history-container" class="history-grid">
-                    </div>
+                </div>
             </section>
 
             <section class="info-section">
@@ -570,8 +576,10 @@
                         <li><a href="meta-extractor.html"><i class="fas fa-chevron-right"></i> EXIF Hunter</a></li>
                         <li><a href="emoji-crypt.html"><i class="fas fa-chevron-right"></i> Emoji Crypt</a></li>
                         <li><a href="wifi-map.html"><i class="fas fa-chevron-right"></i> WiFi Map</a></li>
-<li><a href="fingerprint.html"><i class="fas fa-chevron-right"></i> Fingerprint Test</a></li>
-<li><a href="academy/index.html"><i class="fas fa-chevron-right"></i> Academy & Tutorials</a></li>
+                        <li><a href="fingerprint.html"><i class="fas fa-chevron-right"></i> Fingerprint Test</a></li>
+                        <li><a href="onions.html"><i class="fas fa-chevron-right"></i> Onions Directory</a></li>
+                        <li><a href="onions.html?page=2"><i class="fas fa-chevron-right"></i> Onions Page 2 (Next)</a></li>
+                        <li><a href="academy/index.html"><i class="fas fa-chevron-right"></i> Academy & Tutorials</a></li>
                         <li><a href="privacy.html"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
                     </ul>
                 </div>
@@ -614,13 +622,11 @@
             const comet = document.createElement('div');
             comet.className = 'comet';
 
-            // Random configuration
             const startPosPos = Math.random() * 100;
             const duration = 4 + Math.random() * 6;
             const size = 2 + Math.random() * 3;
             const tailLength = 80 + Math.random() * 150;
 
-            // Apply dynamic styles
             comet.style.left = startPosPos + '%';
             comet.style.setProperty('--comet-duration', duration + 's');
             comet.style.setProperty('--comet-size', size + 'px');
@@ -628,7 +634,6 @@
 
             container.appendChild(comet);
 
-            // Remove after animation
             setTimeout(() => {
                 comet.remove();
             }, duration * 1000);
@@ -639,7 +644,6 @@
             setTimeout(spawnComets, 1500 + Math.random() * 3000);
         }
 
-        // Start animation
         spawnComets();
     </script>
 </body>
