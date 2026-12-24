@@ -1,6 +1,6 @@
 /* ========================
    DORKSEARCH PRO - ONION DIRECTORY & MAIN INDEX
-   Cyberpunk Professional Theme (Complete)
+   Cyberpunk Professional Theme (Complete + Layout Recovery)
    ======================== */
 
 :root {
@@ -737,7 +737,10 @@ header { text-align: center; margin-bottom: 40px; padding: 30px 0; }
     .grid-overlay, .particles-bg, .status-bar, .main-nav, #scroll-top, #toast-container, .comet { display: none !important; }
     body { background: white; color: black; }
 }
-/* Parche de recuperación para grid, tarjetas y paginación */
+
+/* ========================
+   LAYOUT RECOVERY OVERRIDES
+   ======================== */
 #links-container {
     display: grid !important;
     grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)) !important;
